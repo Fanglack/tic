@@ -4,5 +4,4 @@ Features
 - Two-player gameplay.
 - Interactive 3×3 game board.
 - Win and draw detection.
-- Input validation.
 - Option to replay the game.
