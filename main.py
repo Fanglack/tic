@@ -1,4 +1,4 @@
-"""A small, two-player  Tic game."""
+"""A small, two-player  Tic-Tac-Toe game."""
 
 
 def display_board(board: list[str]) -> None:
