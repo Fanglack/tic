@@ -2,7 +2,6 @@
 
 
 def display_board(board: list[str]) -> None:
-	"""Print the current board."""
 	print()
 	for row in range(3):
 		cells = board[row * 3 : row * 3 + 3]
@@ -13,7 +12,6 @@ def display_board(board: list[str]) -> None:
 
 
 def has_won(board: list[str], mark: str) -> bool:
-	"""Return whether mark occupies a complete row, cols, or diagonal!"""
 	winning_lines = (
 		(0, 1, 2),
 		(3, 4, 5),
@@ -28,7 +26,6 @@ def has_won(board: list[str], mark: str) -> bool:
 
 
 def play_game() -> None:
-	"""Run one game until a player wins or the board is full."""
 	board = [str(number) for number in range(1, 10)]
 	current_mark = "X"
 
@@ -60,5 +57,5 @@ def play_game() -> None:
 
 
 if __name__ == "__main__":
-	print("Tic-Tac-Toe!")
+	print("Tic")
 	play_game()
