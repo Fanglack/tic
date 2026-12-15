@@ -22,7 +22,7 @@ def has_won(board: list[str], mark: str) -> bool:
 		(0, 4, 8),
 		(2, 4, 6),
 	)
-	
+	return any(all(board[position] == mark for position in line) for line in winning_lines)
 
 
 def play_game() -> None:
